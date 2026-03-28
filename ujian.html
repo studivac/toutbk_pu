@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CBT UTBK 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <span id="namaPeserta"></span>
+    <h2>Simulasi UTBK 2026</h2>
+    <div id="timer">25:00</div>
+  </div>
+
+  <div class="container">
+    <div class="cbt-layout">
+
+      <!-- Sidebar untuk daftar soal -->
+      <aside id="questionSidebar" class="question-sidebar" aria-label="Daftar Soal"></aside>
+
+      <!-- Area pertanyaan -->
+      <main class="question-area">
+        <div class="question-number">
+          Soal <span id="questionNumber">1</span>
+        </div>
+
+        <div class="progress-bar" aria-label="Progress Soal">
+          <div id="progress"></div>
+        </div>
+
+        <div id="question-container" class="question-container"></div>
+
+        <div class="nav-button">
+          <button id="prevBtn">Previous</button>
+          <button id="nextBtn">Next</button>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>  
